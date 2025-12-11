@@ -21,13 +21,89 @@
 <main>
     <section class="projects">
         <h2>Featured Projects</h2>
-        <p class="projects-intro">A collection of full-stack applications showcasing my expertise in Java Spring Boot, cloud integration, and modern web development.</p>
+        <p class="projects-intro">A collection of full-stack applications showcasing my expertise in modern web development, desktop applications, and cloud integration.</p>
 
+        <!-- A.G.G.A.F Project -->
+        <div class="project-card">
+            <img src="assets/AGGAF.png" alt="A.G.G.A.F Finance Tracker Screenshot">
+            <div class="project-info">
+                <h3>A.G.G.A.F - Personal Finance Tracker</h3>
+                <p>A cloud-integrated WPF desktop application for comprehensive personal finance management. Features include customizable spending categories with color-coded visualization, interactive financial reports with OxyPlot charts, and real-time balance tracking with Azure SQL Database integration.</p>
+
+                <div class="project-features">
+                    <h5>Key Features:</h5>
+                    <ul>
+                        <li>Real-time dashboard with cumulative balance tracking</li>
+                        <li>Custom category system (24 icons, 20 colors)</li>
+                        <li>Interactive charts: bar, pie, line, and top categories</li>
+                        <li>Transaction management with filtering and CSV export</li>
+                        <li>Time-based reports (3, 6, 12 months, all-time)</li>
+                        <li>Secure authentication with BCrypt password hashing</li>
+                    </ul>
+                </div>
+
+                <div class="tech">
+                    <span class="tech-badge">C#</span>
+                    <span class="tech-badge">WPF</span>
+                    <span class="tech-badge">Azure SQL</span>
+                    <span class="tech-badge">Entity Framework 6</span>
+                    <span class="tech-badge">OxyPlot</span>
+                    <span class="tech-badge">XAML</span>
+                    <span class="tech-badge">BCrypt</span>
+                </div>
+
+                <div class="project-buttons">
+                    <a href="https://github.com/Aleksandro-EM/FinanceTracker" class="btn-outline" target="_blank">View Code</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Harmonix Project -->
+        <div class="project-card">
+            <img src="assets/Harmonix.png" alt="Harmonix Music Streaming Screenshot">
+            <div class="project-info">
+                <h3>Harmonix - Music Streaming Platform</h3>
+                <p>A full-stack music streaming application with React frontend and Node.js backend. The platform features cloud-based audio storage with AWS S3, subscription tier management, and a sophisticated music player with queue functionality. Built with RESTful API architecture and secure JWT authentication.</p>
+
+                <div class="project-features">
+                    <h5>Key Features:</h5>
+                    <ul>
+                        <li>Complete music player with queue management</li>
+                        <li>AWS S3 integration for scalable audio storage</li>
+                        <li>Subscription tiers with feature gating</li>
+                        <li>Advanced search and filtering functionality</li>
+                        <li>User playlists and favorites management</li>
+                        <li>JWT-based authentication and authorization</li>
+                    </ul>
+                </div>
+
+                <div class="tech">
+                    <span class="tech-badge">React</span>
+                    <span class="tech-badge">Node.js</span>
+                    <span class="tech-badge">Express</span>
+                    <span class="tech-badge">MySQL</span>
+                    <span class="tech-badge">Sequelize</span>
+                    <span class="tech-badge">AWS S3</span>
+                    <span class="tech-badge">JWT</span>
+                    <span class="tech-badge">Heroku</span>
+                </div>
+
+                <div class="project-buttons">
+                    <a href="https://harmonix-music-app-5d81e64ae05c.herokuapp.com/" class="btn" target="_blank">Live Demo</a>
+                    <a href="https://github.com/Aleksandro-EM/Harmonix" class="btn-outline" target="_blank">View Code</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- CarGo Project -->
         <div class="project-card">
             <img src="assets/cargo.jpg" alt="CarGo Project Screenshot">
             <div class="project-info">
                 <h3>CarGo - Car Rental Platform</h3>
-                <p>A production-ready Spring Boot web application for online car reservations featuring secure payment processing via Stripe API and cloud-based file storage with AWS S3. The platform includes comprehensive role-based access control, image upload functionality, and a complete vehicle management system.</p>
+                <p>A production-ready Spring Boot web application for online car reservations featuring secure payment
+                    processing via Stripe API and cloud-based file storage with AWS S3. The platform includes
+                    comprehensive role-based access control, image upload functionality, and a complete vehicle
+                    management system.</p>
 
                 <div class="project-features">
                     <h5>Key Features:</h5>
@@ -57,10 +133,11 @@
             </div>
         </div>
 
-    <section class="cta">
-        <h3>Interested in Collaborating?</h3>
-        <p>I'm always open to discussing new projects and opportunities.</p>
-        <a href="contact.html" class="btn">Get In Touch</a>
+        <section class="cta">
+            <h3>Interested in Collaborating?</h3>
+            <p>I'm always open to discussing new projects and opportunities.</p>
+            <a href="contact.html" class="btn">Get In Touch</a>
+        </section>
     </section>
 </main>
 
